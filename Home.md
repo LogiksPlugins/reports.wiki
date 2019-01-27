@@ -64,12 +64,10 @@
 
 ### Global Configuration
 You can set $_SESSION['REPORT_CONFIG'] to parameters array, which is then merged with the report configuration at run time. This allows you to insert dynamic variables into the reports.
-`php`
-$_SESSION['REPORT_CONFIG'] = [
+    $_SESSION['REPORT_CONFIG'] = [
 		        "hooks"=> [
 		            "fieldupdate"=> [
             		    "modules"=>["bizflow","bizlogger"]
             		]
 		        ]
 		    ];
-`php`
